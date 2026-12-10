@@ -1,0 +1,38 @@
+	/* Alterar a cor de fundo do body com um tom temático suave */
+body {
+    background-color: #6a8fe2;
+    font-family: 'Georgia', serif;
+}
+
+/* Mudar a cor e o tipo de letra dos títulos */
+h1, h2 {
+    color: #3b2f2f;
+    font-family: 'Times New Roman', serif;
+}
+
+/* Criar a classe .destaque com fundo contrastante e margem personalizada */
+.destaque {
+    background-color: #190c5c; /* Tom encarnado alusivo a Gryffindor */
+    color: #FFFFFF;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+/*
+==================================================
+AVALIAÇÃO METACOGNITIVA - RESPOSTAS
+==================================================
+
+1. Desafio Técnico:
+Qual foi a regra CSS mais difícil de aplicar e como conseguiste superar essa dificuldade?
+R: A regra CSS mais desafiante foi a personalização da classe de destaque com margens e preenchimentos, pois pretendia que o bloco se assemelhasse visualmente ao estilo clássico da escola de Hogwarts. Consegui superar a dificuldade testando cores de fundo contrastantes e ajustando as propriedades de espaçamento de forma autónoma.
+
+2. Correção de Sintaxe:
+Durante os testes no browser, detetaste com certeza algum erro que te tenha obrigado a voltar ao Notepad++ para corrigir. Qual foi o teu erro mais comum?
+R: O erro mais comum que encontrei durante a depuração foi esquecer-me de fechar alguma chaveta ({ }) ou de colocar o ponto e vírgula no final de uma instrução CSS, o que impedia a correta aplicação dos estilos na página web.
+
+3. Autoria:
+Escolhe apenas um dos atributos que usaste (href ou src) e explica pelas tuas próprias palavras, num único parágrafo, para que serve.
+R: O atributo "href" (utilizado na tag <a>) serve para definir o destino de uma hiperligação, especificando exatamente o endereço URL externo (como o site do Wizarding World) para o qual o utilizador é redirecionado ao clicar no link.
+*/
